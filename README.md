@@ -21,39 +21,9 @@ I'm passionate about technology and enjoy building web applications while learni
 
 <h2>Projects</h2>
 
-<h3>Movie Ticket Booking System</h3> 
-- [Movie ticketing] https://github.com/mohunahkunaal-cyber/MovieTicket<br>
-A full-stack web application developed as my final-year diploma project to simplify the cinema ticket booking process. The system allows users to browse movies, select showtimes and seats, book tickets online, and receive electronic tickets. It also includes an administrator dashboard for managing movies, show schedules, venues, and bookings. The project was built using PHP, MySQL, HTML, CSS, JavaScript, and Bootstrap, demonstrating my skills in web development, database design, and user interface development.
-A web application that allows users to:
-<ul>
-  <li>Browse movies</li>
-  <li>Book seats online</li>
-  <li>Receive e-tickets</li>
-  <li>Leave movie reviews</li>
-  <li>Admin dashboard for managing movies and bookings</li>
-</ul>
-
-**Technologies:**
-PHP, MySQL, HTML, CSS, JavaScript, Bootstrap
-
-<h3>Online Game store website</h3> 
-- [HarleyGames] https://github.com/mohunahkunaal-cyber/HarleyGames<br>
-Designed and developed a responsive gaming website featuring an intuitive navigation bar with sections for Home, Categories, Subscription, Contact, Community, and Tournaments. The project focuses on creating a clean user interface and enhancing user experience through organized content and modern web design principles.
-
-A web application that allows users to:
-<ul>
-  <li>Browse Games</li>
-  <li>Buy game online</li>
-  <li>Games are categorized</li>
-  <li>Tournaments available for users</li>
-</ul>
-
-**Technologies:**
-PHP, MySQL, HTML, CSS, JavaScript
----
-<h3>CarWallapper website</h3> 
+<h3>Car Wallpaper website</h3> 
 - [DesignX] https://github.com/mohunahkunaal-cyber/Carwallpaper<br>
-Car Wallpaper is a responsive web application that allows users to explore and download high-quality wallpapers of various car brands and models. It features a clean, user-friendly interface with easy navigation, making it simple for car enthusiasts to discover and enjoy stunning automotive wallpapers across different devices.
+DesignX is the **First website** i develop from scratch for a test on my NCIT Level 4 course, it is a responsive web application Car Wallpaper  that allows users to explore and download high-quality wallpapers of various car brands and models. It features a clean, user-friendly interface with easy navigation, making it simple for car enthusiasts to discover and enjoy stunning automotive wallpapers across different devices.
 A web application that allows users to:
 <ul>
   <li>Browse car wallpapers</li>
@@ -61,11 +31,11 @@ A web application that allows users to:
 </ul>
 
 **Technologies:**
-PHP, MySQL, HTML, CSS, JavaScript
+HTML, CSS
 ---
 <h3>CarShowroom website</h3> 
 - [Elitemotors] https://github.com/mohunahkunaal-cyber/Elitemotors<br>
-Elite Autos is a responsive car showroom website designed to showcase a variety of vehicles through an elegant and user-friendly interface. The platform features a gallery of available cars, an about section, contact information, and a registration page, providing users with a seamless experience while exploring and connecting with the showroom.
+Elite Autos is the **Second website** i develop on my NCIT Level 5 course, its a responsive car showroom website designed to showcase a variety of vehicles through an elegant and user-friendly interface. The platform features a gallery of available cars, an about section, contact information, and a registration page, providing users with a seamless experience while exploring and connecting with the showroom.
 A web application that allows users to:
 <ul>
 <li>Showcases a wide range of vehicles with a clean and modern interface.</li>
@@ -80,8 +50,41 @@ A web application that allows users to:
 **Technologies:**
 PHP, MySQL, HTML, CSS, JavaScript
 ---
+
+<h3>Movie Ticket Booking System(Diploma Semester 4 Final Year project)</h3> 
+- [Movie ticketing] https://github.com/mohunahkunaal-cyber/MovieTicket<br>
+A full-stack web application developed as my final-year diploma project to simplify the cinema ticket booking process. The system allows users to browse movies, select showtimes and seats, book tickets online, and receive electronic tickets. It also includes an administrator dashboard for managing movies, show schedules, venues, and bookings. The project was built using PHP, MySQL, HTML, CSS, JavaScript, and Bootstrap, demonstrating my skills in web development, database design, and user interface development.
+A web application that allows users to:
+<ul>
+  <li>Browse movies</li>
+  <li>Book seats online</li>
+  <li>Receive e-tickets</li>
+  <li>Leave movie reviews</li>
+  <li>Admin dashboard for managing movies and bookings</li>
+</ul>
+
+**Technologies:**
+PHP, MySQL, HTML, CSS, JavaScript, Bootstrap
+---
+<h3>Online Game store website(Diploma Semester 2)</h3> 
+- [HarleyGames] https://github.com/mohunahkunaal-cyber/HarleyGames<br>
+Designed and developed a responsive gaming website featuring an intuitive navigation bar with sections for Home, Categories, Subscription, Contact, Community, and Tournaments. The project focuses on creating a clean user interface and enhancing user experience through organized content and modern web design principles.
+
+A web application that allows users to:
+<ul>
+  <li>Browse Games</li>
+  <li>Buy game online</li>
+  <li>Games are categorized</li>
+  <li>Tournaments available for users</li>
+</ul>
+
+**Technologies:**
+PHP, MySQL, HTML, CSS, JavaScript
+---
+
+
 <h3>Snake&Ladder Game</h3> 
-- [Snake and Ladders] https://github.com/mohunahkunaal-cyber/MovieTicket<br>
+- [Snake and Ladders] https://github.com/mohunahkunaal-cyber/Snake-Ladders<br>
 The Snakes and Ladders game is a classic board game brought to life using C and the SDL2 library suite for rich graphical rendering, text display, image loading, and audio playback. Players take turns rolling a virtual dice. Pawns move across a 10x10 board according to the dice roll. Landing on the base of a ladder moves the player up to a higher cell. Landing on the head of a snake slides the player down to a lower cell. The first player to reach or cross cell 100 wins the game.
 
 
