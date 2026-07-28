@@ -38,7 +38,7 @@ PHP, MySQL, HTML, CSS, JavaScript, Bootstrap
 
 <h3>Online Game store website</h3> 
 Designed and developed a responsive gaming website featuring an intuitive navigation bar with sections for Home, Categories, Subscription, Contact, Community, and Tournaments. The project focuses on creating a clean user interface and enhancing user experience through organized content and modern web design principles.
-- [Movie ticketing] https://github.com/mohunahkunaal-cyber/MovieTicket<br>
+- [Movie ticketing] https://github.com/mohunahkunaal-cyber/HarleyGames<br>
 A web application that allows users to:
 <ul>
   <li>Browse Games</li>
