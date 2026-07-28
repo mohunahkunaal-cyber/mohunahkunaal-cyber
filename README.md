@@ -52,7 +52,7 @@ A web application that allows users to:
 PHP, MySQL, HTML, CSS, JavaScript
 ---
 <h3>CarWallapper website</h3> 
-- [Movie ticketing] https://github.com/mohunahkunaal-cyber/MovieTicket<br>
+- [DesignX] https://github.com/mohunahkunaal-cyber/Carwallpaper<br>
 Car Wallpaper is a responsive web application that allows users to explore and download high-quality wallpapers of various car brands and models. It features a clean, user-friendly interface with easy navigation, making it simple for car enthusiasts to discover and enjoy stunning automotive wallpapers across different devices.
 A web application that allows users to:
 <ul>
@@ -81,9 +81,10 @@ A web application that allows users to:
 PHP, MySQL, HTML, CSS, JavaScript
 ---
 <h3>Snake&Ladder Game</h3> 
+- [Snake and Ladders] https://github.com/mohunahkunaal-cyber/MovieTicket<br>
 The Snakes and Ladders game is a classic board game brought to life using C and the SDL2 library suite for rich graphical rendering, text display, image loading, and audio playback. Players take turns rolling a virtual dice. Pawns move across a 10x10 board according to the dice roll. Landing on the base of a ladder moves the player up to a higher cell. Landing on the head of a snake slides the player down to a lower cell. The first player to reach or cross cell 100 wins the game.
 
-- [Movie ticketing] https://github.com/mohunahkunaal-cyber/MovieTicket<br>
+
 A web application that allows users to:
 <ul>
 <li>🎲 Dice Rolling Animation: Simulates dice rolling with random outcomes.</li>
